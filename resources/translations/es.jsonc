@@ -1,0 +1,12 @@
+{
+  "grab.players_only": "Este comando solo puede usarse por jugadores.",
+  "grab.no_permission": "No tienes permiso para usar el grab.",
+  "grab.must_be_alive": "Tienes que estar vivo para usar el grab.",
+  // {0} = nombre del arma gravitatoria (p. ej. "taser")
+  "grab.mode_enabled": "Modo grab ACTIVADO. Con la {0} en la mano: manten CLICK DERECHO para agarrar, E para acercar, R para alejar. Usa /grab para desactivarlo.",
+  "grab.mode_disabled": "Modo grab desactivado.",
+  "grab.no_target": "No estas mirando a ningun jugador u objeto agarrable.",
+  // {0} = nombre del jugador agarrado
+  "grab.player_grabbed": "Has agarrado a {0}. Suelta el click derecho para soltarlo.",
+  "grab.object_grabbed": "Has agarrado un objeto. Suelta el click derecho para soltarlo."
+}

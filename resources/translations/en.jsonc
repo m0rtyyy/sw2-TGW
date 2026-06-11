@@ -1,0 +1,12 @@
+{
+  "grab.players_only": "This command can only be used by players.",
+  "grab.no_permission": "You don't have permission to use grab.",
+  "grab.must_be_alive": "You must be alive to use grab.",
+  // {0} = name of the gravity weapon (e.g. "taser")
+  "grab.mode_enabled": "Grab mode ENABLED. With the {0} in hand: hold RIGHT CLICK to grab, E to pull closer, R to push away. Use /grab to disable it.",
+  "grab.mode_disabled": "Grab mode disabled.",
+  "grab.no_target": "You are not looking at any grabbable player or object.",
+  // {0} = name of the grabbed player
+  "grab.player_grabbed": "You grabbed {0}. Release right click to drop them.",
+  "grab.object_grabbed": "You grabbed an object. Release right click to drop it."
+}
