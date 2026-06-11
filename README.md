@@ -1,4 +1,4 @@
-# Grab
+# Grab (The Grab Weapon)
 
 A [SwiftlyS2](https://swiftlys2.net/) plugin for Counter-Strike 2 that gives you a **gravity gun**: with the grab weapon in hand, hold right click while aiming at a player or physics object and it will float following your crosshair. You can pull it closer or push it away while holding it.
 
